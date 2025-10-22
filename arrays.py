@@ -1,0 +1,11 @@
+import array as a
+x = a.array("i",[2,5,1,10001,54123])
+print(x)
+y = a.array("i",[1, 3, 5, 3, 7, 9, 3])
+print(y.count(3))
+y.reverse()
+print(y)
+flot = a.array("f",[0.2,0.55,0.123,0.001])
+print(flot)
+U = a.array("u",["5","f","p","e"])
+print(U)
